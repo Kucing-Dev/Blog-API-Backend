@@ -1,8 +1,7 @@
 # Blog API Backend (Actix-Web + PostgreSQL)
 
 A simple yet full‑featured **Blog REST API** built with **Rust (Actix‑Web)** and **PostgreSQL**.
-This project demonstrates relational data modeling, foreign keys, and basic CRUD operations for a blog system.
-
+This project demonstrates relational data modeling, foreign keys, and basic CRUD operations for a blog system. 
 ---
 
 ## 🚀 Features
